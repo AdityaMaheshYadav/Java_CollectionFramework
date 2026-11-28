@@ -1,0 +1,45 @@
+Map -----> It does not extends Collection interface
+
+In Java, a Map is an object that maps keys to values. it cannot contain duplicate keys, and each
+key can map to at most one value. 
+think of it as as dictionary where you look up a word(key) to  find its definition(value).
+
+// apne defination -- pyhton jesi dicitonary hoti hai ider map hai key:value 
+// example roll number : name 
+
+KEY CHARACTERISTICS OF THE MAP interface
+1) KEY VALUE PAIRS : EACH ENTRY IN AM MAP CONSISTS OF A KEY AND A VALUE 
+2) UNIQUE KEYS : no two entries can have the same key 
+3) ONE VALUE PER KEY : each key maps to a single value
+4) ORDER : Some implementaions maintain inserition order (Linkedlistmap), natural order(treemap),
+   no order(hashmap) 
+
+
+key CHARACTERISTICS
+1)unordered: does not maintain any order of its elements.
+2)Allows null keys and values: can have one null key and multiple null value.
+3)Not Synchronized : not thread safe , requires external synchronizationif used in a multi 
+          threading context.
+4)performance: offers constant time performance O(1) for basic operations like get and put assuming the hash function disperse 
+  element properly
+
+
+  As compare to list in which every element is traversal when we want to search a 
+  particular element in set it takes less time to find the element, so set is more
+  efficient
+
+  INTERNAL STRUCTURE OF HASHMAP //*****MOST IMPORTANT***** ASKED IN INTERVIEW 
+  (DIAGRAM IN COPY)
+  HASH function is an algorithm that takes an input(key) and returns a fixed size string
+  of bytes, typically a numerical value. the output is known as a hash code , hash value
+  or simply hash.
+  the primary purpose of a hash function is to map data of arbitrary size to data of fixed
+  size(jitni bhi size ka input dedo ek fixed size ka output milega last mei )
+
+  CHARACTERISTICS OF HASH FUNCTIONS
+1) DETERMINISTIC: the same input will always produce the same output.
+2) FIXED OUTPUT SIZE: regardless of the input size, the hash code has a consistent size
+3) EFFICIENT COMPUTATION: The hash function should compute the hash quickly 
+
+hashmap takes a key and return us index from the bucket 
+
