@@ -42,4 +42,17 @@ key CHARACTERISTICS
 3) EFFICIENT COMPUTATION: The hash function should compute the hash quickly 
 
 hashmap takes a key and return us index from the bucket 
+HOW DATA IS STORED IN HASHMAP
 
+STEP1 Hashing the Key -----> first the key is passed through a hash function to generate
+      a unique hash code(an integer number).this hash code helps determine where the key 
+      value pair will be stored in the array(called a"buckey array").
+
+STEP2 Calculating the Index -----> the hash code is then used to calculate an index in 
+      array(bucket location)using   int index = hashcode%arraysize
+
+      the index decides which bucket will hold this key-value pair.
+
+STEP3 Storing in the bucket -----> the key value pair is stored in the bucket at the calculate
+      index. each bucket can hold multiple key-value pairs.
+      (this is called a collision handling mechanism, discussed later).  
