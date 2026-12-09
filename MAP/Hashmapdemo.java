@@ -32,7 +32,7 @@ class HashMapdemo {
         // how to use loop
         Set<Integer> keys = hashmapdemo.keySet();
         for(int i : keys) {
-            System.out.println(hashmapdemo.get(i));
+            System.out.println(hashmapdemo.get(i)); //9:45 iteration 
         }
         
     }

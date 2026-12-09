@@ -25,8 +25,9 @@ key CHARACTERISTICS
 
 
   As compare to list in which every element is traversal when we want to search a 
-  particular element in set it takes less time to find the element, so set is more
-  efficient
+  particular element in set it takes less time to find the element, so set is
+   more 
+   efficient
 
   INTERNAL STRUCTURE OF HASHMAP //*****MOST IMPORTANT***** ASKED IN INTERVIEW 
   (DIAGRAM IN COPY)
@@ -56,3 +57,77 @@ STEP2 Calculating the Index -----> the hash code is then used to calculate an in
 STEP3 Storing in the bucket -----> the key value pair is stored in the bucket at the calculate
       index. each bucket can hold multiple key-value pairs.
       (this is called a collision handling mechanism, discussed later).  
+
+
+
+HOW HASHMAP RETRIEVES DATA
+      when we call get(key), the hashmap follows these steps
+      1 HASHING THE KEY ----- similar to inserition, the key is hashed using the same Hash
+        function to calculate its hash code
+      
+      2 FINDING THE INDEX ----- the hash code is used to find the index of the bucket where
+        the key value pair is stored.
+
+      3 SEARCHING IN THE BUCKET ----- Once the correct bucket is found it checks for the key
+        in that bucket , if it finds the key , it returns the associated value.
+
+
+      IN COPY ----
+      har node mei kya kya store hota hai 
+      class Node(k,v) {
+            final int hash;    // hash code of the key 
+            final k key;       // the key itself 
+            v value;           // the Value associated with the key 
+            Node<k, v> next;   // pointer to the next node in case of a collision(linked list)
+      }
+      
+
+      HOW DOES THE HASHMAP HNDLE collision(MEANS WHEN KEYS GENERATE THE SAME INDEX)
+
+      since different keys can generate the same index(called collision), HashMap uses a 
+      technique to handle this situation. java's hashmap uses linked lists(or balanced trees
+      after Java 8) for this.
+
+      if multiple key  value pairs map to the same bucket, they are stored in the linked list
+      inside the bucket.
+
+      when a key value pair is retrieved the hashmap traverses the linked list, checking 
+      each key until it finds a match.
+
+
+      HASHMAP RESIZING ( RESHASHING)  -----
+      
+      hashmap has an internal array size which by default is 16. when the number of 
+      elements(key value pairs) grows and exceeds a certain load factor (default is 0.75)
+      Java's HashMap has a default load factor of 0.75 (75%).
+
+     This means when the number of entries exceeds 75% of its current capacity, HashMap 
+     resizes its internal array (buckets).
+
+     hashmap automatically resizes the array to hold more data. this process is called
+     RESHASHING
+
+     the default size of th array is 16 so when more than 12 element are inserted the hashmap
+     will resize.  
+     - Initial capacity = 16
+     - Load factor = 0.75
+     - Threshold = 16 × 0.75 = 12
+     When the number of entries exceeds 12, HashMap resizes its capacity from 16 to 32.
+     so during the rehashing the array size is doubled.
+     1) all existing entries are rehased(i.e their positions are recalulated) and placed in to 
+     placed into the new array.
+     2) this ensures the hashmap continues to perform efficiently even as more data is 
+     added.
+     
+     we can give the intitail capacity and load factor when we declare the hashmap
+     Syntax ----- 
+     HashMap<Integer , String> map = new HashMap<> (intialcapacity: 17 , load factor: 0.5f)
+
+     TIME COMPLEXITY -----
+     Hashmap provides constant time o(1) performance for basic operations like put() and
+     get() ( assuming no collision). however if there are many collisions, and many entries are satored 
+     in the same bucket, the performance can degrade to o(n), where n is the number of 
+     elements in that bucket.
+
+     but after java 8 , if there are too many elements in a bucket, Hashmap Switches to A
+     balanced three instead of a linked list to ensure better performance o(logn).
