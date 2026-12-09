@@ -9,3 +9,8 @@ WE ARE GOING TO USE LINKEDHASHMAP WHEN THE ORDER IS MATTER AND WE NEED TO MAINTA
 ELEMENT ORDER 
 
 like hashmap we can give intialcapacity and load factor to it with ADDITION to accessOrder
+
+
+LINKEDHASHMAP is not thread safe just like hashmap 
+
+LRU CACHE BAKI HAI YE VIDEO HAI DEKHNA BAAD MEI 

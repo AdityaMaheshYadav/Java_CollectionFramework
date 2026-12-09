@@ -1,1 +1,47 @@
 to understand weakhashmap first we have to underastand the garbage collection 
+
+
+explain garbage collection in java
+
+Garbage Collection (GC) in Java is an automatic memory management process 
+where the Java Virtual Machine (JVM) finds and deletes unused objects from heap memory 
+so your program does not run out of space.
+
+
+what is strong reference in java
+
+A Strong Reference is the default type of reference in Java—created whenever you declare 
+a normal variable pointing to an object—which prevents the Garbage Collector from 
+deleting that object as long as the reference exists.
+
+
+How It Works
+
+Any standard object creation in Java creates a strong reference:    java
+StringBuilder builder = new StringBuilder("Hello"); 
+// 'builder' holds a Strong Reference to the StringBuilder object
+
+Use code with caution.
+• Protected from Garbage Collection: Even if the JVM is running completely out of
+ memory and is about to crash with an OutOfMemoryError, the Garbage Collector will 
+ never remove an object that still has a strong reference pointing to it.
+• How it gets collected: The object only becomes eligible for garbage collection on
+ce the strong reference is removed—either by setting the variable to null 
+(builder = null;) or when the variable goes out of scope (such as when a method finishes
+ executing).
+
+
+ow It Compares to Other Reference Types
+
+Because strong references hold onto memory strictly, Java provides three weaker 
+reference types in the java.lang.ref package for specialized tasks like caching:
+
+Reference Type	When Garbage Collected?	Common Use Case
+Strong (Default)	    Only when no references point to it	Everyday coding and normal  
+                        variables
+Soft (SoftReference)	Only when the JVM urgently needs memory	Memory-sensitive 
+                        caches (e.g., caching images)
+Weak (WeakReference)	Immediately on the very next GC cycle	Preventing memory leaks 
+                        in maps (WeakHashMap)
+Phantom (PhantomReference)	Already collected; used just to track cleanup	            
+                             Scheduling post-mortem cleanup actions

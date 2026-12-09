@@ -17,5 +17,9 @@ public class Hashmapdemo4 {
         demo.putIfAbsent("Archesh", 80);
         System.out.println(demo);
 
+
+        //ALL THE ABOVE METHOD CAN BE USED IN LINKEDHASHMAP     
+        
+
     }
 }
