@@ -1,0 +1,11 @@
+In linked hash map there is a doubled linked list along with the array like hashmap 
+that store the entry in there repective order 
+
+It is able to maintain the order of the elment with the help of double linkedlist but 
+because of which it is little bit smaller than the hashmap and take more memory in 
+comparision to hashmap 
+
+WE ARE GOING TO USE LINKEDHASHMAP WHEN THE ORDER IS MATTER AND WE NEED TO MAINTAIN THE
+ELEMENT ORDER 
+
+like hashmap we can give intialcapacity and load factor to it with ADDITION to accessOrder

@@ -1,0 +1,1 @@
+to understand weakhashmap first we have to underastand the garbage collection 
