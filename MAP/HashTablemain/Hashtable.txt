@@ -1,0 +1,13 @@
+----it is a legacy class , Hashtable is a type of database 
+----it was present in jdk 1.0 when collection framework doesnot exists
+----it implement Map
+
+HOW HASHTABLE IS DIFFERNT FORM MAP -----
+
+1 hashtable is Synchronized(means it is thread safe)
+2 in hashmap the values can be null and only one key can be null BUT in hashtable both 
+  values and keys can not be null 
+3 hashtable is a legacy class it is no longer used because it is replaced by Concurrent
+  hashmap 
+4 when we talked about the performance it is slower than the hashmap because it supprt
+  Synchronization  

@@ -1,4 +1,4 @@
-package MAP;
+package MAP.weakhashmap;
 
 import java.lang.ref.WeakReference;
 

@@ -16,7 +16,11 @@ public class sortedmap2 {
 
         System.out.println(map1); // natural sorting way is accending
         // the above code show how we can sort it in decending order with the help of
-        // comparator  
+        // comparator 
+        
+        
+        map1.put( null ,"Ayushman");
+//      if we give null in the key it will give us null pointer exception 
     }
     
 }

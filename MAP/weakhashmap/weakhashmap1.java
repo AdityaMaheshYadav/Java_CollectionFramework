@@ -1,4 +1,4 @@
-package MAP;
+package MAP.weakhashmap;
 
 public class weakhashmap1 {
 

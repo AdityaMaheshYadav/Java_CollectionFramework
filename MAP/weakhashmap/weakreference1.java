@@ -1,4 +1,4 @@
-package MAP;
+package MAP.weakhashmap;
 // STORNG REFERENCE
 
 public class weakreference1 {

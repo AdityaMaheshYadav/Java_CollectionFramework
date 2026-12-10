@@ -18,3 +18,25 @@ System.outprintln(map.firstKey());
 System.outprintln(map.lastKey());
 System.outprintln(map.headMap(91));  // head se start ho kr 91 tak 
 System.outprintln(map.firstMap(91)); // 91 se tial tak
+
+
+
+INTERNALLY WORKING OF THE TREEMAP ----->
+In side the treemap there is red black tree present (it is self balancing binary search 
+tree ) jo hum map mei kr sakte hai vo hum sorted map mei bhi kr sakte hai 
+
+
+
+
+NAVIGABLE MAP EXTENDS THE SORTEDMAP AND TREEMAN IMPLEMENT THE THE NAVIGABLE MAP 
+(SORTEDMAP AND NAVIGABLE MAP ARE THE INTERFACE AND TREEMAP IMPLEMENT THEM BOTH )
+    NavigableMap extends sortedmap providing more powerful navigation options such as
+    finding the closet matching key or retrieving the map in reverse order.
+
+
+HOW NAVIGABLE MAP IS DIFFERENT FORM THE SORTED MAP
+System.out.println(navigable.lowerKey(4)); it returns the gretest key strictly less than 
+the given key, or null if there is no such key 
+
+System.out.println(navigable.ceilingKey(4)); it returns the least key greater than or 
+equal to the given key or null if there is no such key

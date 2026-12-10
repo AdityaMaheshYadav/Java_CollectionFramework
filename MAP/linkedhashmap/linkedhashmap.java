@@ -1,4 +1,4 @@
-package MAP;
+package MAP.linkedhashmap;
 
 import java.util.HashMap;
 import java.util.LinkedHashMap;
