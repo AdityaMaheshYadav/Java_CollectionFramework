@@ -1,0 +1,20 @@
+Sorted map is an interface (there when we try to declare it, it gives us error and asked 
+to implement its methods as shown in Sortedmap1 )
+IT'S implementation class is treemap 
+
+SortedMap is an interface that extends map and guarantees that the entries are sorted 
+based on the keys, either in their natural ordering or by a specified comparator 
+
+USED WHEN ----- WHEN WE HAVE TO SORT ON THE BASIS OF KEYS THEN WE USED SORTED MAP 
+
+////////////////////////////// difference between the comparable and comparator
+
+IN SORTEDMAP THE SORTING IS HAPPEN ON BASED ON KEYS
+
+
+WHY WE USE SORTED MAP IN PLACE OF MAP ----->    because the sorted map has following methods
+
+System.outprintln(map.firstKey());
+System.outprintln(map.lastKey());
+System.outprintln(map.headMap(91));  // head se start ho kr 91 tak 
+System.outprintln(map.firstMap(91)); // 91 se tial tak
