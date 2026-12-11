@@ -1,0 +1,257 @@
+Master Java in 30 Days
+
+Roadmap with Free Resources by techfit.ankit
+
+Here is the complete 30 Days powerful roadmap to master Java from Basic to Advanced:
+
+Week 1: Fundamentals and Basic Syntax
+
+##Day 1: Introduction to Java
+
+- Introduction to programming languages
+
+- Understanding Java program workflow
+
+- JVM, JRE, and JDK architecture
+
+- Setting up IntelliJ IDEA
+
+- Creating your first Java class
+
+## Day 2: Variables and Data Types
+
+- Java keywords
+
+Variables declaration and initialization
+
+- Primitive data types
+
+- Data type implicit conversion
+
+- Java comments
+
+- Practice exercises with variables
+
+## Day 3: Number Systems
+
+- Binary number system overview
+
+- Binary to decimal conversion
+
+- Binary addition and subtraction
+
+- Two's complement
+
+- Practice exercises with number systems
+
+## Day 4-5: Operators
+
+- Arithmetic operators
+
+- Assignment operators
+
+- Relational operators
+
+- Logical operators
+
+- Bitwise operators
+
+- Increment/Decrement operators
+
+- Ternary operators
+
+- Scanner class for user input
+
+- Practice with different operators
+
+Week 2: Control Flow
+
+## Day 6-7: Conditional Statements
+
+- if statements
+
+- if-else statements
+
+- if-else-if ladder
+
+- Nested if-else statements
+
+- Switch statements
+
+- Practice with conditional logic
+
+## Day 8-10: Loops
+
+- Loop components and structure
+
+- for loops
+
+- while loops
+
+- do-while loops
+
+- break statements
+
+- continue statements
+
+- Nested loops
+
+- Pattern printing
+
+- Labeled break and continue
+
+- Practice exercises with loops
+
+Week 3: Arrays and Methods
+
+## Day 11-12: Arrays
+
+- Array fundamentals
+
+- Array creation and initialization
+
+- Array operations
+
+- for-each loop
+
+- Multidimensional arrays
+
+- Array practice problems
+
+## Day 13-14: Methods
+
+- Method overview
+
+- Method components
+
+- Method calling
+
+- Method parameters
+
+- Math class methods
+
+- Practice creating methods
+
+## Day 15-16: Strings
+
+- String creation
+
+- String immutability
+
+- String comparison
+
+- String methods
+
+- String manipulation exercises
+
+Week 4: Object-Oriented Programming (OOP)
+
+## Day 17-18: Classes and Objects
+
+- OOP introduction
+
+- Class creation
+
+- Object instantiation
+
+- Method overloading
+
+- Constructors
+
+- 'this' keyword
+
+- Practice with classes and objects
+
+## Day 19-20: Inheritance
+
+- Inheritance basics
+
+- Method overriding
+
+- 'super' keyword
+
+- 'this' vs 'super'
+
+- 'final' keyword
+
+- Inheritance exercises
+
+## Day 21-22: Encapsulation
+
+- Packages
+
+- Package importing
+
+- Access modifiers
+
+- Data hiding
+
+- Static keyword
+
+- Static methods
+
+- Encapsulation practice
+
+## Day 23-24: Abstraction and Interfaces
+
+- Abstract classes
+
+- Abstraction concepts
+
+- Interfaces
+
+- Default methods in interfaces
+
+- Interface implementation
+
+- Practice with abstraction
+
+Week 5: Advanced Concepts ## Day 25-26: Inner Classes
+
+- Inner classes
+
+- Nested static classes
+
+- Anonymous classes
+
+- Functional interfaces
+
+- Lambda expressions
+
+- Practice with inner classes
+
+## Day 27-28: Memory Management
+
+- Java memory overview
+
+- Heap memory
+
+- Stack memory
+
+- Memory management exercises
+
+## Day 29-30: Object Class and Polymorphism
+
+- Object class methods
+
+- Polymorphism concepts
+
+- Method overriding
+
+- Runtime polymorphism
+
+Free Resources
+
+You can refer any of the courses given below:
+
+a) Java Full Course by Anuj Bhaiya
+
+https://www.youtube.com/watch?v=NNLoi8QqzaY
+
+b) Java Full Course by Bro Code
+
+https://www.youtube.com/watch?v=xk4 1vDrzzo
+
+c) Java Full Course by Prashant Sir (If you want to learn in deep, This is best) Part 1:
+
+https://www.youtube.com/watch?v=PymbRTMb4hY&t=23904s Part 2: https://www.youtube.com/watch?v=nNLgygSl-rE&t=4s 
