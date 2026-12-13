@@ -11,3 +11,23 @@ HOW HASHTABLE IS DIFFERNT FORM MAP -----
   hashmap 
 4 when we talked about the performance it is slower than the hashmap because it supprt
   Synchronization  
+
+
+
+
+  Locking Mechanism------
+
+  ----Hashtable---- Whole-object lock: Synchronizes every method, locking the entire table 
+                    for both reads and writes.
+  ----ConcurrentHashMap---- Bucket-level lock: Locks only the specific bucket (node) being modified; 
+                            reads (get()) are completely lock-free.
+
+
+
+Concurrency & Speed
+
+----Hashtable----Slow: Only one thread can access the map at a time, creating a bottleneck
+----ConcurrentHashMap---- Fast: Multiple threads can read simultaneously and write to different
+                        buckets at the same time.
+
+

@@ -17,5 +17,6 @@ public class hashtable1 {
       System.out.println(hashtable);
 
     }
-    
+    // ///////////////////// why does it print the element in the decending order
+    // 3.15 
 }
